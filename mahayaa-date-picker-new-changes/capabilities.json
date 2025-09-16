@@ -1,0 +1,128 @@
+{
+    "privileges": [],
+    "dataRoles": [
+        {
+            "displayName": "Date",
+            "name": "date",
+            "kind": "GroupingOrMeasure"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "categorical": {
+                "categories": {
+                    "for": {
+                        "in": "date"
+                    },
+                    "dataReductionAlgorithm": {
+                        "top": {}
+                    }
+                }
+            }
+        }
+    ],
+    "objects": {
+        "general": {
+            "displayName": "General",
+            "properties": {
+                "filter": {
+                    "displayName": "Filter",
+                    "type": {
+                        "filter": {}
+                    }
+                }
+            }
+        },
+        "dataPoint": {
+            "displayName": "Data colors",
+            "properties": {
+                "defaultColor": {
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "showAllDataPoints": {
+                    "type": {
+                        "bool": true
+                    }
+                },
+                "fill": {
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "fillRule": {
+                    "type": {
+                        "fillRule": {}
+                    }
+                },
+                "fontSize": {
+                    "type": {
+                        "numeric": true
+                    }
+                }
+            }
+        },
+        "presets": {
+            "displayName": "Presets",
+            "properties": {
+                "preset": {
+                    "displayName": "Chart Filter",
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "none",
+                                "displayName": "None"
+                            },
+                            {
+                                "value": "thisMonth",
+                                "displayName": "This Month"
+                            },
+                            {
+                                "value": "lastMonth",
+                                "displayName": "Last Month"
+                            },
+                            {
+                                "value": "last7Days",
+                                "displayName": "Last 7 Days"
+                            },
+                            {
+                                "value": "last30Days",
+                                "displayName": "Last 30 Days"
+                            }
+                        ]
+                    }
+                },
+                "Selection Style": {
+                    "displayName": "Selection Style",
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "slider",
+                                "displayName": "Slider"
+                            },
+                            {
+                                "value": "calender",
+                                "displayName": "Calender"
+                            }
+                        ]
+                    }
+                },
+                "toggleOption": {
+                    "displayName": "Pop Up Mode",
+                    "type": {
+                        "bool": true
+                    }
+                }
+            }
+        }
+    }
+}
